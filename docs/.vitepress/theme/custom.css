@@ -1,0 +1,110 @@
+/* ===== Quantum 学习网站自定义样式 ===== */
+
+/* —— 自定义容器：重要公式 —— */
+.custom-block.formula {
+  background-color: var(--vp-c-bg-soft);
+  border: 1px solid var(--vp-c-brand-1);
+  border-left: 6px solid var(--vp-c-brand-1);
+  border-radius: 8px;
+  padding: 20px 24px;
+  margin: 24px 0;
+  overflow-x: auto;
+}
+
+/* 暗色模式适配 */
+.dark .custom-block.formula {
+  background-color: rgba(99, 102, 241, 0.06);
+  border-color: rgba(99, 102, 241, 0.5);
+  border-left-color: var(--vp-c-brand-1);
+}
+
+.custom-block.formula .custom-block-title {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--vp-c-brand-1);
+  margin-bottom: 8px;
+  letter-spacing: 0.3px;
+}
+
+.custom-block.formula p {
+  margin: 0;
+  line-height: 1.8;
+}
+
+.custom-block.formula .katex-display {
+  margin: 0.5em 0;
+}
+
+/* 让行内公式在背景块中更明显 */
+.custom-block.formula .katex {
+  font-size: 1.1em;
+}
+
+/* —— 独立的数学公式块（display math）自动加背景 —— */
+.vp-doc .katex-display {
+  background-color: var(--vp-c-bg-soft);
+  border-radius: 6px;
+  padding: 12px 20px;
+  margin: 16px 0;
+  overflow-x: auto;
+  border: 1px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.vp-doc .katex-display:hover {
+  border-color: var(--vp-c-brand-2);
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+
+.dark .vp-doc .katex-display {
+  background-color: rgba(255,255,255,0.02);
+  border-color: rgba(255,255,255,0.04);
+}
+
+.dark .vp-doc .katex-display:hover {
+  border-color: rgba(99, 102, 241, 0.4);
+}
+
+/* —— 提示块（tip/warning）公式适配 —— */
+.custom-block.tip .katex-display,
+.custom-block.warning .katex-display,
+.custom-block.danger .katex-display {
+  background-color: rgba(255,255,255,0.15);
+  border: none;
+  padding: 8px 16px;
+}
+
+/* —— 表格内公式背景保持简洁 —— */
+.vp-doc td .katex-display {
+  background: none;
+  padding: 0;
+  margin: 0;
+  border: none;
+}
+
+/* —— 代码块公式 —— */
+.vp-doc .vp-adaptive-theme .katex-display {
+  background: none;
+  padding: 0;
+}
+
+/* —— 页脚修改 —— */
+.VPFooter .copyright {
+  color: var(--vp-c-text-2);
+  font-size: 0.85rem;
+}
+
+/* —— 首页特性卡片微调 —— */
+.VPFeatures .VPFeature {
+  border-radius: 12px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.VPFeatures .VPFeature:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.dark .VPFeatures .VPFeature:hover {
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}

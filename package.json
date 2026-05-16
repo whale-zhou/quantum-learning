@@ -1,0 +1,25 @@
+{
+  "name": "quantum-learning",
+  "version": "1.0.0",
+  "description": "从零开始学习量子力学的知识体系——微积分、线性代数、实分析、泛函分析到量子力学",
+  "type": "module",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "keywords": [
+    "quantum-mechanics",
+    "mathematics",
+    "physics",
+    "learning"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "vitepress": "^1.6.3",
+    "vue": "^3.5.13"
+  },
+  "dependencies": {
+    "markdown-it-mathjax3": "^4.3.2"
+  }
+}
